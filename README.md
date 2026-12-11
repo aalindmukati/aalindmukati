@@ -6,7 +6,7 @@ this is my readme
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · aalindmukati</sub></p>
 <h1>Aalind Mukati</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Aspiring CS engineer</h2>
 <p>EKE @ SRM | ML + quant | Leading Varsity”</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
