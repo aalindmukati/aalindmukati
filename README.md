@@ -47,4 +47,3 @@
 
 <p align="center"><sub>Aalind Mukati</sub></p>
 
-<p align="center"><sub>Aalind Mukati · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aalindmukati">GitSkins</a></sub></p>
